@@ -14,7 +14,7 @@ This image was my testbed for developing/implementing transparency, object compo
 
 Script file: [pyramid.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/pyramid.acn)
 
-This happens to light traversing many objects with frequent reflections and refractions? The picture shows 35 slightly colored glass marbles. 30 are stacked to form a pyramid. The scene has little ambient light and one strong light source located outside the field of view but visible in the specular reflections on the marbles. This image was a testbed for speed optimizing path tracing.
+This happens to light traversing many objects with frequent reflections and refractions. The picture shows 35 slightly colored glass marbles. 30 are stacked to form a pyramid. The scene has little ambient light and one strong light source located outside the field of view but visible in the specular reflections on the marbles. This image was a testbed for speed optimizing path tracing.
 
 ## Diamond
 ![Diamond](https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond.acn.png)
