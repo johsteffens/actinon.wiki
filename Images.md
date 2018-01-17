@@ -25,4 +25,13 @@ Care about some glamour? The physical properties of a diamond are actually an ea
 
 The tricky part was finding a proper pose and light to make it glitter. I eventually gave up on that and composed a nice golden stand instead. This picture demonstrates many features of the ray-tracer: Fresnel reflection, Fresnel refraction, chromatic reflection, diffuse reflection, diffuse shadow, caustics etc.
 
+## Caustic of Caustic
+![CausicOfCausic](https://raw.githubusercontent.com/johsteffens/actinon/master/image/caustic_of_caustic.acn.png)
 
+Script file: [caustic_of_caustic.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/caustic_of_caustic.acn)
+
+A problem, which cannot be trivially solved by photon-mapping, is caustics induced by other caustics. This is one reason why (for the time being) I've chosen path tracing over photon mapping. Path tracing can compute the effect, provided one allows deep enough recursion.
+
+This picture demonstrates the effect: It shows the arrangement: marble-wall-marble-wall. The first wall is slightly lifted to let light from first-order-caustic pass underneath. The second marble is completely in the shadow and therefore cannot produce a caustic of the light source. The bright area on the second wall is actually a second-order caustic from the first caustic.
+
+Path tracing for higher order caustics is computationally expensive. We keep the effort in reasonable bounds by limiting the path-length and modulating the amount of path samples by light-attenuation at a given recursion-level.
