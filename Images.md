@@ -1,6 +1,6 @@
 # Images created with Actinon
 
-Below are some rendered images together with its corresponding script file and a few comments. Most images were rendered with 10 threads on a 4-core HT platform. The render-time per image lies within 15 and 45 minutes. 
+Below are some images together with its corresponding script file and a few comments. Most images were rendered with 10 threads on a 4-core HT platform. The render-time per image lies within 15 and 45 minutes. 
 
 ## Wine Glass
 ![Wine Glass](https://raw.githubusercontent.com/johsteffens/actinon/master/image/wine_glass.acn.png)
