@@ -36,7 +36,7 @@ This happens to light traversing many objects with frequent reflections and refr
 Script file: [ruby_heart.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/ruby_heart.acn)
 
 If ruby gemstones can be polished to a perfect sphere, this is how they might look like.
-<br> <br> <br> <br> <br>
+<br> <br> <br> <br>
 
 ---
 
