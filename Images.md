@@ -29,6 +29,17 @@ This happens to light traversing many objects with frequent reflections and refr
 
 ---
 
+[<img align = "left" width = "300" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/ruby_heart.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/ruby_heart.acn.png "Click to enlarge" )
+
+## For My Wife: Ruby Heart
+
+Script file: [ruby_heart.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/ruby_heart.acn)
+
+If ruby gemstones can be polished to a perfect sphere, this is how they might look like.
+<br> <br> <br> <br> <br>
+
+---
+
 [<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond.acn.png "Click to enlarge" )
 
 ## Diamond
