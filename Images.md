@@ -58,7 +58,7 @@ Somewhat tricky was finding a proper pose and light to make it glitter. I eventu
 
 Script file: [caustic_of_caustic.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/caustic_of_caustic.acn)
 
-Caustics induced by other caustics is a condition, which cannot be trivially solved by photon-mapping. (Recursive) path tracing, on the other hand, can in principle compute it correctly. This is one reason why (for the time being) I've chosen path tracing over photon mapping. 
+Caustics induced by other caustics is a condition which cannot be trivially solved by photon-mapping. (Recursive) path tracing, on the other hand, can in principle compute it correctly. This is one reason why (for the time being) I've chosen path tracing over photon mapping. 
 
 This picture demonstrates the effect: It shows the arrangement marble-wall-marble-wall. The left wall is slightly lifted to let light from the left caustic pass underneath. The right marble is completely in the shadow and thus produces no direct caustic of the light-source. However, the bright area on the right wall is a (second-order) caustic of the first one.
 
