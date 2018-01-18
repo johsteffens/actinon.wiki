@@ -47,8 +47,8 @@ The tricky part was finding a proper pose and light to make it glitter. I eventu
 
 Script file: [caustic_of_caustic.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/caustic_of_caustic.acn)
 
-Caustics induced by other caustics is a problem, which cannot be trivially solved by photon-mapping. Path tracing can compute the effect correctly, provided one allows deep enough recursion. This is one reason why (for the time being) I've chosen path tracing over photon mapping. 
+Caustics induced by other caustics is a condition, which cannot be trivially solved by photon-mapping. (Recursive) path tracing, on the other hand, can in principle compute it correctly. This is one reason why (for the time being) I've chosen path tracing over photon mapping. 
 
-This picture demonstrates the condition. It shows the arrangement marble-wall-marble-wall. The first wall is slightly lifted to let light from first caustic pass underneath. The second marble is completely in the shadow and thus produces no direct caustic of the light-source. However, the bright area on the second wall is a (second-order) caustic of the first one.
+This picture demonstrates the effect: It shows the arrangement marble-wall-marble-wall. The left wall is slightly lifted to let light from the left caustic pass underneath. The right marble is completely in the shadow and thus produces no direct caustic of the light-source. However, the bright area on the right wall is a (second-order) caustic of the first one.
 
-Path tracing for higher order caustics is computationally expensive. We keep the effort in reasonable bounds by limiting the path-length and modulating the amount of path samples by light-attenuation at a given recursion-level.
+Using recursive path tracing to render higher order caustics is computationally expensive. The effort grows exponentially with recursion-depth. We keep it in reasonable bounds by limiting the path-length triggering a recursion and by modulating the amount of path samples with ray-attenuation.
