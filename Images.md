@@ -51,4 +51,4 @@ Caustics induced by other caustics is a condition, which cannot be trivially sol
 
 This picture demonstrates the effect: It shows the arrangement marble-wall-marble-wall. The left wall is slightly lifted to let light from the left caustic pass underneath. The right marble is completely in the shadow and thus produces no direct caustic of the light-source. However, the bright area on the right wall is a (second-order) caustic of the first one.
 
-Using recursive path tracing to render higher order caustics is computationally expensive. The effort grows exponentially with recursion-depth. We keep it in reasonable bounds by limiting the path-length triggering a recursion and by modulating the amount of path samples with ray-attenuation.
+Using recursive path tracing to render higher order caustics is computationally expensive. Each extra order needs an extra recursion. The effort grows exponentially with recursion-depth. We keep it in reasonable bounds by limiting the number of recursions, by limiting the path-length triggering a recursion and by modulating the amount of path samples with ray-attenuation.
