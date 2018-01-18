@@ -9,7 +9,7 @@ Below are some images with corresponding script files and a few comments. Most i
 
 Script file: [wine_glass.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/wine_glass.acn)
 
-This image was my testbed for solving/implementing object composition, refraction, media transition (here water<->glass) and physically correct light absorption in transparent media. I also wanted to demonstrate caustics. The script file is highly commented, serving as mini-tutorial into the Actinon scripting language.
+This image was testbed for solving/implementing object composition, refraction, media transition (here water<->glass) and physically correct light absorption in transparent media. It also demonstrates caustics. The script file is highly commented, serving as mini-tutorial into the Actinon scripting language.
 
 ---
 
@@ -18,7 +18,7 @@ This image was my testbed for solving/implementing object composition, refractio
 
 Script file: [pyramid.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/pyramid.acn)
 
-This happens to light traversing many objects with frequent reflections and refractions. The picture shows 35 slightly colored glass marbles. 30 are stacked to form a pyramid. The scene has little ambient light and one strong light source located outside the field of view but visible in specular reflections on the marbles. This image was a testbed for speed optimizing path tracing code.
+This happens to light traversing many objects with frequent reflections and refractions. The picture shows 35 slightly colored glass marbles. 30 are stacked to form a pyramid. The scene has little ambient light and one strong light source located outside the field of view but visible in specular reflections on the marbles.
 
 ---
 
