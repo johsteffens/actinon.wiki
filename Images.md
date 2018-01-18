@@ -4,7 +4,7 @@ Below are some images with corresponding script files and a few comments. Most i
 
 ---
 
-[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/wine_glass.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/wine_glass.acn.png)
+[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/wine_glass.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/wine_glass.acn.png "Click to enlarge" )
 
 ## Wine Glass
 
