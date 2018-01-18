@@ -48,7 +48,7 @@ Script file: [diamond.acn](https://github.com/johsteffens/actinon/blob/master/sr
 
 The physical properties of a diamond are actually an easy matter for Actinon: _Uncolored transparency with refractive index of 2.42_. An inside-composition with 57 planes and one sphere was used to approximate the _Old European Cut_. 
 
-The tricky part was finding a proper pose and light to make it glitter. I eventually gave up on that and composed a nice golden stand instead. This picture demonstrates many features of the ray-tracer: Fresnel reflection, Fresnel refraction, chromatic reflection, diffuse reflection, diffuse shadow, caustics etc.
+The tricky part was finding a proper pose and light to make it glitter. I eventually gave up on that and composed a golden stand instead. This picture demonstrates many features of the ray-tracer: Fresnel reflection, Fresnel refraction, chromatic reflection, diffuse reflection, diffuse shadow, caustics etc.
 
 ---
 
