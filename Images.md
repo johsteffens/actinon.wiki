@@ -19,7 +19,7 @@ This image was testbed for solving/implementing object composition, refraction, 
 
 ---
 
-[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/pyramid.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/pyramid.acn.png)
+[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/pyramid.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/pyramid.acn.png "Click to enlarge" )
 
 ## Pyramid
 
@@ -29,7 +29,7 @@ This happens to light traversing many objects with frequent reflections and refr
 
 ---
 
-[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond.acn.png)
+[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond.acn.png "Click to enlarge" )
 
 ## Diamond
 
@@ -41,7 +41,7 @@ The tricky part was finding a proper pose and light to make it glitter. I eventu
 
 ---
 
-[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/caustic_of_caustic.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/caustic_of_caustic.acn.png)
+[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/caustic_of_caustic.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/caustic_of_caustic.acn.png "Click to enlarge" )
 
 ## Caustic of Caustic
 
