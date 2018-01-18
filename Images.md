@@ -2,6 +2,11 @@
 
 Below are some images with corresponding script files and a few comments. Most images were rendered with 10 threads on a 4-core HT platform. The render-time per image lies within 15 and 45 minutes. 
 
+   * Location of images: [https://github.com/johsteffens/actinon/tree/master/image](https://github.com/johsteffens/actinon/tree/master/image)
+   * Location of scripts: [https://github.com/johsteffens/actinon/tree/master/src_acn](https://github.com/johsteffens/actinon/tree/master/src_acn)
+
+Click on an image to get full resolution.
+
 ---
 
 [<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/wine_glass.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/wine_glass.acn.png "Click to enlarge" )
