@@ -48,7 +48,7 @@ Script file: [diamond.acn](https://github.com/johsteffens/actinon/blob/master/sr
 
 The physical properties of a diamond are approximated by choosing uncolored transparency with refractive index of 2.42. An inside-composition with 57 planes and one sphere was used in this picture to approximate the "Old European Cut". 
 
-The tricky part was finding a proper pose and light to make it glitter. I eventually gave up on that and composed a golden stand instead. This picture demonstrates many features of the ray-tracer: Fresnel reflection, Fresnel refraction, chromatic reflection, diffuse reflection, diffuse shadow, caustics etc.
+Somewhat tricky was finding a proper pose and light to make it glitter. I eventually gave up on that and composed a golden stand instead. This picture demonstrates many features of the ray-tracer: Fresnel reflection, Fresnel refraction, chromatic reflection, diffuse reflection, diffuse shadow, caustics etc.
 
 ---
 
