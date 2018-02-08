@@ -63,3 +63,13 @@ Caustics induced by other caustics is a condition which cannot be trivially solv
 This picture demonstrates the effect: It shows the arrangement marble-wall-marble-wall. The left wall is slightly lifted to let light from the left caustic pass underneath. The right marble is completely in the shadow and thus produces no direct caustic of the light-source. However, the bright area on the right wall is a (second-order) caustic of the first one.
 
 Using recursive path tracing to render higher order caustics is computationally expensive. Each extra order needs an extra recursion. The effort grows exponentially with recursion-depth. We keep it in reasonable bounds by limiting the number of recursions, by limiting the path-length triggering a recursion and by modulating the amount of path samples with ray-attenuation.
+
+---
+
+[<img align = "left" width = "200" height = "300" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/paraffin_lamp.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/paraffin_lamp.png "Click to enlarge" )
+
+## Paraffin Lamp
+
+Script file: [paraffin_lamp.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/paraffin_lamp/paraffin_lamp.acn)
+
+Her is a more complex object using more advanced features of the Actinon language. No mesh was used. The lamp is solely composed from primitives such as 'plane', 'ellipsoid', 'hyperboloid' (of which cylinder and cone are special cases) and torus. These objects (except torus) can be expressed by the surface function ax^2+by^2+cz^2+r, which is generalized as 'squaroid'.
