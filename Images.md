@@ -72,6 +72,6 @@ Using recursive path tracing to render higher order caustics is computationally 
 
 Script file: [paraffin_lamp.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/paraffin_lamp/paraffin_lamp.acn)
 
-Here is a more complex object using advanced features of the script language. Still, no mesh is needed: The lamp is solely composed from primitives, such as **ellipsoid** and **hyperboloid** of which *sphere*, *cylinder*, plane and *cone* are special cases. These objects can also be expressed by the same distance function ax^2+by^2+cz^2+r, which is called **squaroid** in actinon. The squaroid yiels a convenient closed-form solution for ray-object intersection. 
+Here is a more complex object using advanced features of the script language. Still, no mesh is needed: The lamp is solely composed from primitive shapes, such as **ellipsoid** and **hyperboloid** of which *sphere*, *cylinder*, plane and *cone* are special cases. These shapes can also be expressed by the same distance function ax^2+by^2+cz^2+r, which is called **squaroid** in actinon. The squaroid yiels a convenient closed-form solution for ray-object intersection. 
 
-Another primitive used is the *torus*. The ray-torus intersection is currently solved iteratively, because it involves a quartic polynomial.
+Another primitive shape used is the *torus*. The ray-torus intersection is currently solved iteratively, because it involves a quartic polynomial.
