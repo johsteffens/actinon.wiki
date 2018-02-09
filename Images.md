@@ -1,6 +1,6 @@
 # Images created with Actinon
 
-Below are some images with corresponding script files and a few comments. Most images were rendered using 10 threads on a Quad-Core-HT-Platform. The render-time per image lies within 15 and 45 minutes. 
+Below are some images with corresponding script files and a few comments. Most images were rendered using 10 threads on a Quad-Core-HT-Platform.
 
    * Location of images: [https://github.com/johsteffens/actinon/tree/master/image](https://github.com/johsteffens/actinon/tree/master/image)
    * Location of scripts: [https://github.com/johsteffens/actinon/tree/master/src_acn](https://github.com/johsteffens/actinon/tree/master/src_acn)
