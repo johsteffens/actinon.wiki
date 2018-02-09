@@ -77,6 +77,16 @@ The latter four have infinite expansion. Finite objects are constructed by **ins
 
 ---
 
+[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/many_spheres.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/many_spheres.acn.png "Click to enlarge" )
+
+## Many Objects
+
+Script file: [many_spheres.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/many_spheres.acn)
+
+This image shows 8^5 (=32768) spheres. Ideally, the computational effort need grow only logarithmically with the number of objects. To achieve this efficiency in actinon, individual objects can be grouped into **compounds**. An (spherical) **envelope** can be associated with a compound, which defines an area where all objects are guaranteed to be inside. The envelope can be specified manually or computed automatically, if so desired.
+
+---
+
 [<img align = "left" width = "200" height = "300" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/paraffin_lamp.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/paraffin_lamp.acn.png "Click to enlarge" )
 
 ## Paraffin Lamp
