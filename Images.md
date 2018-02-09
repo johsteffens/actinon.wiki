@@ -58,11 +58,11 @@ Somewhat tricky was finding a proper pose and light to make it glitter. I eventu
 
 Script file: [caustic_of_caustic.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/caustic_of_caustic.acn)
 
-Caustics induced by other caustics is a condition which cannot be trivially solved by photon-mapping. (Recursive) path tracing, on the other hand, can in principle compute it correctly. This is one reason why (for the time being) I've chosen path tracing over photon mapping. 
+Caustics induced by other caustics is a condition which cannot be trivially solved by photon-mapping. (Recursive) path tracing, on the other hand, can in principle compute it correctly.
 
-This picture demonstrates the effect: It shows the arrangement marble-wall-marble-wall. The left wall is slightly lifted to let light from the left caustic pass underneath. The right marble is completely in the shadow and thus produces no direct caustic of the light-source. However, the bright area on the right wall is a (second-order) caustic of the first one.
+This picture demonstrates the effect: The left wall is slightly lifted to let light from the left caustic pass underneath. The right marble is in the shadow and thus produces no direct caustic of the light-source. However, the bright area on the right wall is a (second-order) caustic of the first one.
 
-Using recursive path tracing to render higher order caustics is computationally expensive. Each extra order needs an extra recursion. The effort grows exponentially with recursion-depth. We keep it in reasonable bounds by limiting the number of recursions, by limiting the path-length triggering a recursion and by modulating the amount of path samples with ray-attenuation.
+Rendering higher order caustics via path-tracing is computationally expensive. Since the order is given by recursion depth, the effort grows exponentially. We keep it in reasonable bounds by limiting the number of recursions, limiting the path-length and modulating the amount of path samples with ray-attenuation.
 
 ---
 
