@@ -73,7 +73,7 @@ Rendering higher order caustics via path-tracing is computationally expensive. S
 Script file: [primitives.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/primitives.acn)
 
 A collection of primitives: **Sphere**, **Ellipsoid**(s), **Torus**, **Hyperboloid**, **Cone**, **Cylinder** and **Plane** (as floor).
-The latter four have infinite expansion. Finite objects are constructed by **inside-composition**, which is a set of objects, where each surface area is only valid *inside* all other objects of the set. Its complement is the **outside-composition**. Together with **object-inversion** (swapping inside <-> outside), most conceivable shapes can be easily constructed from such primitives.
+The latter four have infinite expansion. Finite objects are constructed by **inside-composition**, which is a set of objects, where each surface area is only valid *inside* all other objects of the set. Its complement is the **outside-composition**. Together with **object-inversion** (swapping inside <-> outside), many complex shapes can be easily constructed from such primitives.
 
 ---
 
