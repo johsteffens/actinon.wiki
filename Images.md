@@ -66,7 +66,7 @@ Using recursive path tracing to render higher order caustics is computationally 
 
 ---
 
-[<img align = "left" width = "200" height = "300" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/paraffin_lamp.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/paraffin_lamp.png "Click to enlarge" )
+[<img align = "left" width = "200" height = "300" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/paraffin_lamp.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/paraffin_lamp.acn.png "Click to enlarge" )
 
 ## Paraffin Lamp
 
