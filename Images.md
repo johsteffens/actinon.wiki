@@ -68,7 +68,7 @@ Rendering higher order caustics via path-tracing is computationally expensive. S
 
 [<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/primitives.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/primitives.acn.png "Click to enlarge" )
 
-## Pimitives
+## Primitives
 
 Script file: [primitives.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/primitives.acn)
 
