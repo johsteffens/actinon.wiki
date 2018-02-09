@@ -66,12 +66,14 @@ Rendering higher order caustics via path-tracing is computationally expensive. S
 
 ---
 
-[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/pimitives.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/pimitives.acn.png "Click to enlarge" )
+[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/primitives.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/primitives.acn.png "Click to enlarge" )
 
 ## Pimitives
 
-Script file: [pimitives.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/pimitives.acn)
+Script file: [primitives.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/primitives.acn)
 
+A collection of primitives: **Sphere**, **Ellipsoid**(s), **Torus**, **Hyperboloid**, **Cone**, **Cylinder** and **Plane** (as floor).
+The latter four have infinite expansion. Finite objects are constructed by **inside-composition**, which is a set of objects, where each surface area is only valid *inside* all other objects of the set. Its complement is the **outside-composition**. Together with **object-inversion** (swapping inside <-> outside), most conceivable shapes can be easily constructed from such primitives.
 
 ---
 
@@ -81,6 +83,4 @@ Script file: [pimitives.acn](https://github.com/johsteffens/actinon/blob/master/
 
 Script file: [paraffin_lamp.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/paraffin_lamp/paraffin_lamp.acn)
 
-Here is a more complex object. Still, no mesh is needed: The lamp is solely composed from primitive shapes, such as **ellipsoid** and **hyperboloid** of which *sphere*, *cylinder*, plane and *cone* are special cases. These can be expressed by one distance function ax^2+by^2+cz^2+r, which, in actinon-syntax, is called **squaroid**. The squaroid has a convenient closed-form solution for ray-object intersection. 
-
-Another shape used is the *torus*. The ray-torus intersection is currently solved iteratively, because it involves a quartic polynomial.
+Here is a more complex object. No mesh is used. The lamp is solely composed from primitive shapes.
