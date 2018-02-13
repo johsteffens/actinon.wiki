@@ -105,4 +105,4 @@ Here is a more complex object. No mesh is used. The lamp is solely composed from
 
 Script file: [hanging_lamp.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/hanging_lamp/hanging_lamp.acn)
 
-A hanging-lamp modeled after antique ceiling lamps.
+A hanging-lamp modeled after the fashion of antique ceiling lamps.
