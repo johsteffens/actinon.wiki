@@ -99,7 +99,7 @@ Here is a more complex object. No mesh is used. The lamp is solely composed from
 
 ---
 
-[<img align = "left" width = "300" height = "400" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/hanging_lamp_acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/hanging_lamp_acn.png "Click to enlarge" )
+[<img align = "left" width = "225" height = "300" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/hanging_lamp_acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/hanging_lamp_acn.png "Click to enlarge" )
 
 ## Hanging Lamp
 
