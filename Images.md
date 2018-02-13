@@ -94,3 +94,13 @@ This image shows 8^5 (=32768) spheres. Ideally, the computational effort grows o
 Script file: [paraffin_lamp.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/paraffin_lamp/paraffin_lamp.acn)
 
 Here is a more complex object. No mesh is used. The lamp is solely composed from primitive shapes.
+
+---
+
+[<img align = "left" width = "300" height = "400" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/hanging_lamp_acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/hanging_lamp_acn.png "Click to enlarge" )
+
+## Hanging Lamp
+
+Script file: [hanging_lamp.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/hanging_lamp/hanging_lamp.acn)
+
+A hanging-lamp modeled after antique ceiling lamps.
