@@ -105,4 +105,6 @@ Here is a more complex object. No mesh is used. The lamp is solely composed from
 
 Script file: [hanging_lamp.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/hanging_lamp/hanging_lamp.acn)
 
-A hanging-lamp modeled after the fashion of antique ceiling lamps.
+A hanging-lamp modeled after the fashion of antique ceiling lamps. 
+
+The code of this object is distributed across [multible files](https://github.com/johsteffens/actinon/tree/master/src_acn/hanging_lamp). There are three major parts: *shade*, *stand* and the inner *oil-lamp*. Each part was designed separately. If you look closely, you can see that the oil-lamp is a modified version of the paraffin-lamp above.
