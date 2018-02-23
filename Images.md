@@ -107,4 +107,4 @@ Script file: [hanging_lamp.acn](https://github.com/johsteffens/actinon/blob/mast
 
 A hanging-lamp modeled after the fashion of antique ceiling lamps. 
 
-The code of this object is distributed across [multible files](https://github.com/johsteffens/actinon/tree/master/src_acn/hanging_lamp). There are three major parts: *shade*, *stand* and the inner *oil-lamp*. Each part was designed separately. If you look closely, you can see that the oil-lamp is a modified version of the paraffin-lamp above.
+The code of this object is distributed across [multiple files](https://github.com/johsteffens/actinon/tree/master/src_acn/hanging_lamp). There are three major parts: *shade*, *stand* and the inner *oil-lamp*. Each part was designed separately. If you look closely, you can see that the oil-lamp is a modified version of the paraffin-lamp above.
