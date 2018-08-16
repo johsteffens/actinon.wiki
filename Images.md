@@ -30,8 +30,6 @@ This image was testbed for solving/implementing object composition, refraction, 
 Script files: [diamond.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/diamond.acn)
  [diamond_video.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/diamond_video.acn)
 
-On YouTube: [Rotating Diamond](https://www.youtube.com/watch?v=1TEnvwMXju4)
-
 The physical properties of a diamond are approximated by choosing uncolored transparency with refractive index of 2.42. An inside-composition with 57 planes and one sphere was used in this picture to get the shape of the "Old European Cut". This rendering demonstrates many features of the ray-tracer: Fresnel reflection, Fresnel refraction, chromatic reflection, diffuse reflection, diffuse shadow, caustics etc.
 
 ---
