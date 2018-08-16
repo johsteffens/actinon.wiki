@@ -9,34 +9,15 @@ Click on an image to get full resolution.
 
 ---
 
-[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/wine_glass.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/wine_glass.acn.png "Click to enlarge" )
-
 ## Wine Glass
+
+[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/wine_glass.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/wine_glass.acn.png "Click to enlarge" )
 
 Script file: [wine_glass.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/wine_glass.acn)
 
 This image was testbed for solving/implementing object composition, refraction, media transition (here water<->glass) and physically correct light absorption in transparent media. It also demonstrates caustics. The script file is highly commented, serving as mini-tutorial into the Actinon scripting language.
 
----
-
-[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/pyramid.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/pyramid.acn.png "Click to enlarge" )
-
-## Pyramid
-
-Script file: [pyramid.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/pyramid.acn)
-
-This happens to light traversing many objects with frequent reflections and refractions. The picture shows 35 slightly colored glass marbles. 30 are stacked to form a pyramid. The scene has little ambient light and one strong light source located outside the field of view but visible in specular reflections on the marbles.
-
----
-
-[<img align = "left" width = "300" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/ruby_heart.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/ruby_heart.acn.png "Click to enlarge" )
-
-## For My Wife: Ruby Heart
-
-Script file: [ruby_heart.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/ruby_heart.acn)
-
-If ruby gemstones can be polished to a perfect sphere, this is how they might look like.
-<br> <br> <br> <br>
+<br> <br> <br>
 
 ---
 
@@ -49,13 +30,38 @@ If ruby gemstones can be polished to a perfect sphere, this is how they might lo
 Script files: [diamond.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/diamond.acn)
  [diamond_video.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/diamond_video.acn)
 
+On YouTube: [Rotating Diamond](https://www.youtube.com/watch?v=Fczo9nKcm8Q)
+
 The physical properties of a diamond are approximated by choosing uncolored transparency with refractive index of 2.42. An inside-composition with 57 planes and one sphere was used in this picture to get the shape of the "Old European Cut". This rendering demonstrates many features of the ray-tracer: Fresnel reflection, Fresnel refraction, chromatic reflection, diffuse reflection, diffuse shadow, caustics etc.
 
 ---
 
-[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/caustic_of_caustic.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/caustic_of_caustic.acn.png "Click to enlarge" )
+## For My Wife: Ruby Heart
+
+[<img align = "left" width = "300" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/ruby_heart.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/ruby_heart.acn.png "Click to enlarge" )
+
+Script file: [ruby_heart.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/ruby_heart.acn)
+
+If ruby gemstones can be polished to a perfect sphere, this is how they might look like.
+<br> <br> <br> <br> <br> <br> <br>
+
+---
+
+## Pyramid
+
+[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/pyramid.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/pyramid.acn.png "Click to enlarge" )
+
+Script file: [pyramid.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/pyramid.acn)
+
+This happens to light traversing many objects with frequent reflections and refractions. The picture shows 35 slightly colored glass marbles. 30 are stacked to form a pyramid. The scene has little ambient light and one strong light source located outside the field of view but visible in specular reflections on the marbles.
+
+<br> <br> <br>
+
+---
 
 ## Caustic of Caustic
+
+[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/caustic_of_caustic.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/caustic_of_caustic.acn.png "Click to enlarge" )
 
 Script file: [caustic_of_caustic.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/caustic_of_caustic.acn)
 
