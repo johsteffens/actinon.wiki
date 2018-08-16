@@ -40,18 +40,16 @@ If ruby gemstones can be polished to a perfect sphere, this is how they might lo
 
 ---
 
-[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond.acn.png "Click to enlarge" )
+[<img width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond.acn.png "Click to enlarge" )
 
-[<img align = "left" width = "200" height = "150" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond_video.acn.image_000049.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond_video.acn.image_000049.png "Click to enlarge" )
+[<img width = "200" height = "150" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond_video.acn.image_000049.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/diamond_video.acn.image_000049.png "Click to enlarge" )
 
 ## Diamond
 
 Script files: [diamond.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/diamond.acn)
  [diamond_video.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/diamond_video.acn)
 
-The physical properties of a diamond are approximated by choosing uncolored transparency with refractive index of 2.42. An inside-composition with 57 planes and one sphere was used in this picture to get the shape of the "Old European Cut". 
-
-Somewhat tricky was finding a proper pose and light to make it glitter. I eventually gave up on that and composed a golden stand instead. This picture demonstrates many features of the ray-tracer: Fresnel reflection, Fresnel refraction, chromatic reflection, diffuse reflection, diffuse shadow, caustics etc.
+The physical properties of a diamond are approximated by choosing uncolored transparency with refractive index of 2.42. An inside-composition with 57 planes and one sphere was used in this picture to get the shape of the "Old European Cut". This picture demonstrates many features of the ray-tracer: Fresnel reflection, Fresnel refraction, chromatic reflection, diffuse reflection, diffuse shadow, caustics etc.
 
 ---
 
