@@ -32,6 +32,8 @@ Script files: [diamond.acn](https://github.com/johsteffens/actinon/blob/master/s
 
 The physical properties of a diamond are approximated by choosing uncolored transparency with refractive index of 2.42. An inside-composition with 57 planes and one sphere was used in this picture to get the shape of the "Old European Cut". This rendering demonstrates many features of the ray-tracer: Fresnel reflection, Fresnel refraction, chromatic reflection, diffuse reflection, diffuse shadow, caustics etc.
 
+'Dispersion' is a feature that Actinon cannot handle (yet). It means correctly simulating wavelength-dependent optical properties. E.g. the refractive index of a real diamond spans the range 2.40 ... 2.47 within the visible spectrum; enough to produce the famous glitter of colors. So, getting dispersion right is probably the next development step for the software.
+
 ---
 
 ## For My Wife: Ruby Heart
