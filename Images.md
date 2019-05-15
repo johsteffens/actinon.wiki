@@ -65,11 +65,11 @@ This happens to light traversing many objects with frequent reflections and refr
 
 Script file: [caustic_of_caustic.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/caustic_of_caustic.acn)
 
-Caustics induced by other caustics is a condition which cannot be trivially solved by photon-mapping. (Recursive) path tracing, on the other hand, can in principle compute it correctly.
+Caustics induced by other caustics is a condition which cannot be trivially solved by photon-mapping. (Recursive) path tracing, on the other hand, can compute it correctly.
 
-This picture demonstrates the effect: The left wall is slightly lifted to let light from the left caustic pass underneath. The right marble is in the shadow and thus produces no direct caustic of the light-source. However, the bright area on the right wall is a (second-order) caustic of the first one.
+This picture demonstrates the effect: Light is emitted into the scene from the upper left area. The left marble produces a caustic right under the left wall. The left wall is slightly lifted to let light from that caustic pass underneath. The right marble is in the shadow and thus produces no direct caustic of the light-source. However, the bright area on the right wall is a (second-order) caustic of the first one.
 
-Rendering higher order caustics via path-tracing is computationally expensive. Since the order is given by recursion depth, the effort grows exponentially. We keep it in reasonable bounds by limiting the number of recursions, limiting the path-length and modulating the amount of path samples with ray-attenuation.
+Rendering higher order caustics via path-tracing is computationally expensive. Since the order correlates with recursion depth, the effort grows exponentially. We keep it in reasonable bounds by controlling the number of recursions, limiting the path-length and modulating the amount of path samples with ray-attenuation.
 
 ---
 
