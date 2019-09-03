@@ -100,8 +100,8 @@ This image shows 8^5 (=32768) spheres. Ideally, the computational effort grows o
 
 ## Paraffin Lamp
 
-Script file: [paraffin_lamp.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/paraffin_lamp/paraffin_lamp.acn)
-Script file: [paraffin_lamp_on_ledge.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/paraffin_lamp_on_ledge/paraffin_lamp_on_ledge.acn)
+Script file: [paraffin_lamp.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/paraffin_lamp/paraffin_lamp.acn),
+[paraffin_lamp_on_ledge.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/paraffin_lamp_on_ledge/paraffin_lamp_on_ledge.acn)
 
 Here is a more complex object. No mesh is used. The lamp is solely composed from primitive shapes.
 <br> <br> <br> <br>
