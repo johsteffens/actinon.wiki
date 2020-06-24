@@ -105,7 +105,7 @@ Script file: [paraffin_lamp.acn](https://github.com/johsteffens/actinon/blob/mas
 
 Here is a more complex object. No mesh is used. Lamp and ledge are solely composed from primitive shapes.
 <br> <br> <br> <br>
-<br> <br>
+<br> <br> <br> <br>
 
 ---
 
