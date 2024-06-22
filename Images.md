@@ -73,32 +73,36 @@ Rendering higher order caustics via path-tracing is computationally expensive. S
 
 ---
 
-[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/primitives.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/primitives.acn.png "Click to enlarge" )
-
 ## Primitives
+
+[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/primitives.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/primitives.acn.png "Click to enlarge" )
 
 Script file: [primitives.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/primitives.acn)
 
 A collection of primitives: **Sphere**, **Ellipsoid**(s), **Torus**, **Hyperboloid**, **Cone**, **Cylinder** and **Plane** (as floor).
 The latter four have infinite expansion. Finite objects are constructed by **inside-composition**, which is a set of objects, where each surface area is only valid *inside* all other objects of the set. Its complement is the **outside-composition**. Together with **object-inversion** (swapping inside <-> outside), many complex shapes can be easily constructed from such primitives.
 
+<br> <br> <br>
+
 ---
 
-[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/many_spheres.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/many_spheres.acn.png "Click to enlarge" )
-
 ## Many Objects
+
+[<img align = "left" width = "200" height = "200" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/many_spheres.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/many_spheres.acn.png "Click to enlarge" )
 
 Script file: [many_spheres.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/many_spheres.acn)
 
 This image shows 8^5 (=32768) spheres. Ideally, the computational effort grows only logarithmically with the number of objects. This efficiency can be achieved in actinon with a little extra work: Individual objects can be grouped into so-called **compounds** and a (spherical) **envelope** can be associated with a compound or object, which defines an area where all objects are guaranteed to be inside. It is also possible to have actinon estimate the envelope, which (due to generous error margins) comes with a slight speed disadvantage and no guarantee of success in case the shape is a too complex composite or (near-)degenerate (e.g. ultra-thin or infinite in size).
 
+<br> <br> <br>
+
 ---
+
+## Paraffin Lamp
 
 [<img align = "left" width = "200" height = "300" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/paraffin_lamp.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/paraffin_lamp.acn.png "Click to enlarge" )
 
 [<img align = "left" width = "225" height = "300" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/paraffin_lamp_on_ledge.acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/paraffin_lamp_on_ledge.acn.png "Click to enlarge" )
-
-## Paraffin Lamp
 
 Script file: [paraffin_lamp.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/paraffin_lamp/paraffin_lamp.acn),
 [paraffin_lamp_on_ledge.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/paraffin_lamp_on_ledge/paraffin_lamp_on_ledge.acn)
@@ -106,12 +110,13 @@ Script file: [paraffin_lamp.acn](https://github.com/johsteffens/actinon/blob/mas
 Here is a more complex object. No mesh is used. Lamp and ledge are solely composed from primitive shapes.
 <br> <br> <br> <br>
 <br> <br> <br> <br>
+<br> <br> <br> <br>
 
 ---
 
-[<img align = "left" width = "225" height = "300" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/hanging_lamp_acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/hanging_lamp_acn.png "Click to enlarge" )
-
 ## Hanging Lamp
+
+[<img align = "left" width = "225" height = "300" src = "https://raw.githubusercontent.com/johsteffens/actinon/master/image/hanging_lamp_acn.png">](https://raw.githubusercontent.com/johsteffens/actinon/master/image/hanging_lamp_acn.png "Click to enlarge" )
 
 Script file: [hanging_lamp.acn](https://github.com/johsteffens/actinon/blob/master/src_acn/hanging_lamp/hanging_lamp.acn)
 
